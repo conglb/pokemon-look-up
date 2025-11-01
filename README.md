@@ -21,7 +21,7 @@ ability_id: cut from ability_URL
 type_id: cut from move_URL
 ```
 ##### Loading
-###### Pokemon table;
+###### Pokemon table
 ```
 id INTEGER PRIMARY KEY — Pokédex ID (1..)
 name TEXT UNIQUE — Pokémon name (e.g., bulbasaur)
